@@ -34,8 +34,9 @@ Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5
   den Backlog sichtbar, ohne das grüne Basis-Gate zu brechen.
 - **Schritt 2 (erledigt):** **Patient** ist ÜLB-konform (`meta.profile` = `KBV_PR_MIO_ULB_Patient`,
   Name als family/given). Das Base-Gate lädt das ÜLB-Paket mit → das geclaimte Profil wird im
-  **blockierenden** Gate erzwungen; Gesamt-Bundle weiter 0 errors. Sektionsweise geht es weiter
-  (Composition, Condition, …).
+  **blockierenden** Gate erzwungen; Gesamt-Bundle weiter 0 errors.
+- **Schritt 3 (erledigt):** **Condition (Diagnose)** ÜLB-konform — verificationStatus + CodeSystem-Versionen
+  + ICD-10-GM-Version, `recordedDate`→`onsetDateTime`. Bundle weiter 0 errors. Weiter: Composition, Observations, …
 - **Gemessenes Gap (Bundle-Ebene):** `Bundle.meta` (ÜLB verlangt `meta.profile`) + Constraint
   „genau eine ÜLB-konforme Composition". Jeder Fehler ist ein Tor zu tieferen Anforderungen
   (meta.profile je Ressource → KBV-Basisprofile → Slices/Identifier).
