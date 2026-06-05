@@ -42,8 +42,10 @@ Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5
 - **Schritt 5 (erledigt):** **Dokumentierende Einheit** (Organization ← PractitionerRole → Practitioner, aus dem
   Tenant) einmal je Bundle als Pflicht-`recorder` — damit **AllergyIntolerance** ÜLB-konform. Diese Einheit wird
   künftig auch `performer` (Observations) + `author` (Composition). Bundle 0 errors.
-- **Konform bisher:** Patient, Condition, Device, AllergyIntolerance, Organization/Practitioner/PractitionerRole.
-  **Composition kommt zuletzt** (geschlossenes Sektions-Slicing + Pflicht-`author` + Pflicht-Sektion `pflegegrad`).
+- **Schritt 6 (erledigt):** **Vital-Observations** (7 Arten: Gewicht, Größe, Blutdruck, Puls, SpO2, Atemfrequenz,
+  Blutzucker) ÜLB-konform — SNOMED+LOINC-Coding, performer, fixe Einheiten. Bundle 0 errors.
+- **Konform bisher:** Patient, Condition, Device, AllergyIntolerance, Organization/Practitioner/PractitionerRole,
+  Vital-Observations. **Composition kommt zuletzt** (geschlossenes Sektions-Slicing + Pflicht-`author` + `pflegegrad`).
 - **Gemessenes Gap (Bundle-Ebene):** `Bundle.meta` (ÜLB verlangt `meta.profile`) + Constraint
   „genau eine ÜLB-konforme Composition". Jeder Fehler ist ein Tor zu tieferen Anforderungen
   (meta.profile je Ressource → KBV-Basisprofile → Slices/Identifier).
