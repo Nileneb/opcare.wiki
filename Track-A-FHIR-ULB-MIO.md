@@ -1,0 +1,51 @@
+# Track A — FHIR & ÜLB-MIO (Daten-Konformität)
+
+**Quelle:** PIO Überleitungsbogen `kbv.mio.ueberleitungsbogen` 1.0.0 (FHIR R4; Deps `kbv.basis 1.3.0`,
+`de.basisprofil.r4 1.3.2`). Das ist der veröffentlichte FHIR-MIO der Pflegeüberleitung — ein exakt
+normiertes Anforderungsprofil als beste verfügbare Spec.
+
+## Architektur-Leitsatz
+
+**Zukunftsfest ≠ 90 Tabellen.** Das Paket hat 90 Ressourcen-Profile (davon 59 Observation). OPCare nutzt
+ein generisches Assessment-/Instrument-System + einen Vitalwert-Store + einen config-getriebenen
+Status-Observation-Katalog. Codierte Einzelwerte → Katalog-Eintrag (kein neues Table); Score-Panels →
+Instrument seeden; eigene Ressourcentypen → eigener Mapper.
+
+## Umgesetzte Sektionen (13)
+
+| ÜLB-Sektion | OPCare-Quelle | FHIR-Ressource |
+|---|---|---|
+| Diagnosen | ResidentDiagnosis (ICD-10-GM) | Condition |
+| Allergien | ResidentAllergy | AllergyIntolerance |
+| Medikation | Prescription (PZN/ATC) | MedicationStatement |
+| Pflegeplan | CareMeasure | CarePlan |
+| Vitalwerte | VitalReading (inkl. Körpergröße) | Observation (LOINC) |
+| Funktionsbeurteilungen | Barthel-Index (Assessment) | Observation survey + hasMember |
+| Bewusstsein / Kontinenz / Ernährung / Atmung | StatusObservation-Katalog | Observation (SNOMED) |
+| Medizinprodukte | ResidentDevice | Device |
+| Angehörige | ResidentContact | RelatedPerson |
+| Verlauf | CareReport | Composition-Narrativ |
+
+Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5.0` → **0 errors**.
+
+## Phase 6 — ÜLB-Vollkonformität (iterativ)
+
+- **Schritt 1 (erledigt):** nicht-blockierender ÜLB-Konformitäts-Job im `fhir-validate`-Workflow macht
+  den Backlog sichtbar, ohne das grüne Basis-Gate zu brechen.
+- **Gemessenes Gap (Bundle-Ebene):** `Bundle.meta` (ÜLB verlangt `meta.profile`) + Constraint
+  „genau eine ÜLB-konforme Composition". Jeder Fehler ist ein Tor zu tieferen Anforderungen
+  (meta.profile je Ressource → KBV-Basisprofile → Slices/Identifier).
+- **Reihenfolge:** Inhalte konform machen → dann `meta.profile` sektionsweise claimen.
+- **Tooling-Hinweis:** `kbv.basis 1.3.0` erzeugt im aktuellen Validator einen bekannten Snapshot-Fehler
+  (`Same id 'Observation.dataAbsentReason'`) — KBV/Validator-Inkompatibilität, nicht unsere Daten.
+
+## Screenshots
+
+### Bewohner-Übersicht (Erfassungs-Cards: Diagnosen, Allergien, Einschätzungen, Medizinprodukte, Angehörige)
+![Bewohner-Übersicht](resident-show.png)
+
+### Barthel-Index — Funktionsassessment (rendert ohne UI-Code über die generische Engine)
+![Barthel-Index](barthel-assessment.png)
+
+### Assessment-Verlauf
+![Assessment-Verlauf](assessment-verlauf.png)

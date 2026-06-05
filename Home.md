@@ -1,1 +1,22 @@
-Welcome to the opcare wiki!
+# OPCare — Projekt-Wiki
+
+OPCare ist eine Open-Source-Pflegedokumentation für die stationäre Altenpflege (Laravel 13 / PHP 8.4 /
+Livewire 4), ausgerichtet auf moderne deutsche Standards (FHIR, ÜLB-MIO, QDVS/DAS-Pflege) — ohne
+Rechtsgate, solange keine Echt-Patientendaten verarbeitet werden.
+
+Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut les- und exportierbar.
+
+## Seiten
+
+- **[[Track A FHIR ULB MIO]]** — Daten-Konformität: Gap-Analyse gegen den Pflegeüberleitungs-MIO,
+  umgesetzte Phasen, Screenshots der Oberfläche.
+- **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
+
+## Aktueller Stand (Track A — Daten-Konformität)
+
+Das FHIR-R4-Pflegeüberleitungs-Dokument (Document-Bundle) umfasst **13 Composition-Sektionen**:
+Diagnosen · Allergien · Medikation · Pflegeplan · Vitalwerte · Funktionsbeurteilungen (Barthel) ·
+Atmung · Bewusstsein/Orientierung · Kontinenz · Ernährung · Medizinprodukte · Angehörige · Verlauf.
+
+Validiert im CI mit dem **amtlichen HL7-FHIR-Validator** gegen R4 + `de.basisprofil.r4#1.5.0`: **0 errors**.
+ÜLB-MIO-Vollkonformität (`meta.profile`) wird in Phase 6 schrittweise erreicht (siehe Track-A-Seite).
