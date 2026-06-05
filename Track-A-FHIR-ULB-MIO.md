@@ -47,8 +47,20 @@ Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5
 - **Schritt 7 (erledigt):** **MedicationStatement + Medication** ÜLB-konform (medicationReference statt inline).
 - **Konform bisher:** Patient, Condition, Device, AllergyIntolerance, Organization/Practitioner/PractitionerRole,
   Vital-Observations (7), MedicationStatement+Medication.
-- **Schritt 8 (final, offen):** **Composition + Bundle** — der Schlussstein, der das ganze Dokument als ÜLB-MIO
-  claimt (Pflicht-`author`, Pflicht-Sektion `pflegegrad`, geschlossenes Sektions-Slicing, Bundle-Profil).
+- **Schritt 7 (erledigt):** **MedicationStatement + Medication** (medicationReference statt inline).
+- **Konform (im Gate erzwungen):** Patient, Condition, AllergyIntolerance, Device, MedicationStatement+Medication,
+  Vital-Observations (7), Organization/Practitioner/PractitionerRole.
+- **Schritt 8 (final, GROSSER BLOCK — präzise charakterisiert, bewusst nicht halbfertig geclaimt):**
+  **Composition + Bundle**. Empirisch geprüft: die ÜLB-Composition referenziert **nicht** die Blatt-Ressourcen
+  direkt, sondern verlangt eine eigene **Sektions-Wrapper-Schicht** —
+  - `vitalparameter` → **DiagnosticReport** (bündelt die Vital-Observations)
+  - `allergien`/`funktionsbeurteilungen`/`medizinprodukte`/Kontinenz/Atmung → je eigene **Presence-/Wrapper-Observation**
+  - `pflegerischeMassnahme` → **Procedure** (nicht CarePlan)
+  - `pflegegrad` → Care_Level-Observation **mit Beantragungsstatus-Extension**; Sektionstitel **fix**, Slicing geschlossen.
+
+  Das ist ≈10 neue Mapper + DiagnosticReport/Procedure — vergleichbar mit dem gesamten Blatt-Aufwand. Wurde
+  empirisch validiert und **sauber zurückgerollt** (Gate bleibt grün, 0 errors), bleibt als nächster großer Block.
+  Die generische Composition (deutsche Titel) bleibt bis dahin valides FHIR.
 - **Gemessenes Gap (Bundle-Ebene):** `Bundle.meta` (ÜLB verlangt `meta.profile`) + Constraint
   „genau eine ÜLB-konforme Composition". Jeder Fehler ist ein Tor zu tieferen Anforderungen
   (meta.profile je Ressource → KBV-Basisprofile → Slices/Identifier).
