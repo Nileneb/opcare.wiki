@@ -21,6 +21,10 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   erste Vision-Stufe über die Pflege hinaus, wiederverwendbares Ticket-Muster.
 - **[[Medizinprodukte]]** — Bestandsverzeichnis + Medizinproduktebuch (MPBetreibV § 13/§ 14) mit
   STK/MTK-Prüffristen-Ampel, Einweisungen und Vorkommnissen (BfArM).
+- **[[Beschwerden Gewaltschutz]]** — Beschwerden/Gewaltvorfälle (§ 113 SGB XI, Landes-WTG) erfassen und an die
+  betroffene Abteilung weiterleiten — anonym oder namentlich, je nach Wahl des Melders; Bereichsrolle wird benachrichtigt.
+- **[[Gremien Heimbeirat]]** — Heimbeirat/Bewohnervertretung (HeimmwV, § 10 WBVG), Qualitätszirkel (§ 113 SGB XI)
+  und Arbeitsschutzausschuss (§ 11 ASiG) mit Wahlperioden- und Sitzungs-Ampel.
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:

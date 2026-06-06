@@ -24,6 +24,14 @@ Aus **Datum + Intervall** ergibt sich die Fälligkeit: **gültig** (grün), **f�
 **überfällig** (rot), **anlassbezogen** (grau). Ein fehlender fristgebundener Nachweis erscheint als **„fehlt"**.
 Der Kopf zeigt die Anzahl überfälliger Nachweise; Leitung (admin/pflegefachkraft) erfasst neue Nachweise direkt.
 
+## Betriebsärztliche & sicherheitstechnische Betreuung (ASiG / DGUV V2)
+
+Zweite Sektion der Seite: Stammdaten zu **Betriebsarzt** und **Fachkraft für Arbeitssicherheit (Sifa)** —
+intern/extern, Kontakt, jährliche Einsatzzeit (DGUV V2) und **Begehungsintervall** mit Begehungs-Ampel
+(überfällig/Vertrag abgelaufen → rot, fällig oder noch keine Begehung → amber). Bestellung ist ab 1 Beschäftigtem
+Pflicht (ASiG §§ 2/5/6). Diese Personen speisen den Arbeitsschutzausschuss (§ 11 ASiG) auf der
+[[Gremien Heimbeirat]]-Seite.
+
 ## Wiederverwendbares Muster
 
 „Pflicht-Nachweis je Subjekt + Wiederholungsintervall + Ampel" ist das in der Recherche identifizierte
