@@ -36,6 +36,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Norm Recherche Backlog]]** — Tiefenrecherche 2026-06: Arbeitsschutz, §113c-Betreuungsschlüssel,
 - **[[Skill Baum Berechtigungsmatrix]]** — Spec: wer darf was (Vorbehalt/Delegation), Skill-Baum, Beauftragten-Register.
   positive Schichtregeln, MinIO-Datei-Upload, Top-10-Audit-Lücken (Specs für den weiteren Ausbau).
+- **[[AI-Services-Plan]]** — geplant: Ollama/whisperX als Container mit Port-Healthcheck, VLM-Beleg-Capture
+  (Foto→Vorschlag→berechtigte Bestätigung), Budget-Setzungen für die Taschengeldkasse.
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
 
 ## Aktueller Stand (Track A — Daten-Konformität)
