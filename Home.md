@@ -28,6 +28,12 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Vertretung Betreuungsrecht]]** — rechtliche Vertretung mit Aufgabenkreisen (§§ 1814 ff. BGB), read-only
   Vertreter-Portal, Pflicht-mit-Frist (§ 1863 Bericht) und Ereignis-Workflow (§ 1821: MD-Begutachtung,
   Heilbehandlung, Krankenhaus, Heimvertrag, Briefwahl → aufgabenkreis-gefilterte Benachrichtigung).
+- **[[Datenschutz VVT AVV]]** — Datenschutz-Register: Verzeichnis von Verarbeitungstätigkeiten (Art. 30 DSGVO)
+  mit Prüf-Frist-Ampel, Auftragsverarbeitungen (Art. 28) und vorlagefähigem Art-30-Export.
+- **[[Hygiene MRE]]** — Hygieneplan (Dokument-mit-Freigabe) + MRE-/Infektions-Surveillance je Bewohner mit
+  Meldepflicht-Verfolgung (§ 23 / §§ 6/7 IfSG).
+- **[[Fortbildungsplan]]** — Pflicht-Themen-Matrix mit Auffrischungs-Ampel (QPR QB6): macht die
+  Fortbildungspflicht des Trägers je Mitarbeiter:in operativ.
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
