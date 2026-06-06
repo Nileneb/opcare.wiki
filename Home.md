@@ -16,6 +16,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Benutzer, gekoppelt an Rollen + Dienstplan-Pensum.
 - **[[QM-Norm-Checkliste]]** — alle Normen als datengetriebene Checkliste (QPR QB1–6 + Hygiene/DSGVO/
   Arbeitsschutz/Hauswirtschaft/Haustechnik/Heimrecht) mit Erfüllungsgrad + Gesetzeslinks.
+- **[[Haustechnik Instandhaltung]]** — Mängelmeldungen + Wartungsplan mit Prüffristen (DIN 31051);
+  erste Vision-Stufe über die Pflege hinaus, wiederverwendbares Ticket-Muster.
 - **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
   („Bürokratie ist die Spezifikation").
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
