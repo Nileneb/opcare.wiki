@@ -39,6 +39,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Energiebarometer]]** — freiwilliges, anonymes Team-Energiebarometer (§ 26 BDSG/§ 87 BetrVG): nur aktueller
   Wert, kein Verlauf, anonymer Hausschnitt mit k-Anonymität.
 - **[[Freie Hauptbuchung]]** — generischer Buchungssatz „Soll an Haben" direkt im Hauptbuch (GoB/PBV).
+- **[[VLM-Beleg-Capture]]** — Belegfoto → KI-Extraktion → Einsortierungs-Vorschlag → berechtigte Bestätigung bucht
+  (Human-in-the-loop, kein stiller Schreibvorgang).
 - **[[Spitzenzeiten Spitzendienste]]** — tageszeitliche Bedarfs-Fenster (Mahlzeiten/Grundpflege) mit Soll-Personen,
   Wochen-Deckungsmatrix gegen die geplanten Schichten + Vorschläge für kurze Spitzendienste.
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
