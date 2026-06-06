@@ -27,6 +27,7 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Betreuungsschluessel Schichtregeln]]** — §113c-Personalbedarf im Dienstplan (Soll-vs-Ist-Ampel) + ergonomische Schichtregeln.
 - **[[Arbeitsschutz Nachweise]]** — Nachweis-mit-Frist (Unterweisung/Vorsorge/Erste Hilfe/Brandschutz/BEM) mit Fälligkeits-Ampel.
 - **[[Auto Dienstplan]]** — automatischer Wochen-Dienstplan-Vorschlag aus Soll/ArbZG/Ergonomie/Wünschen; PDL prüft & gibt frei.
+- **[[Tauschboerse]]** — Dienste tauschen, Krankmeldung (öffnet Vertretung) + Mindest-Fachkraftquote im Generator.
 - **[[Praevention]]** — kassenfinanzierte Prävention (§5 SGB XI) je Handlungsfeld + Verwendungsnachweis.
 - **[[BtM Nachweis]]** — rechtssichere Betäubungsmittel-Nachweisführung (§13 BtMVV): bewohnerbezogen, append-only, Monatsabschluss.
 - **[[FEM]]** — freiheitsentziehende Maßnahmen (§1831 BGB): mildere Mittel, Genehmigungs-/Befristungs-Ampel, Protokoll.
