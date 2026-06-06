@@ -26,6 +26,7 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
 - **[[Betreuungsschluessel Schichtregeln]]** — §113c-Personalbedarf im Dienstplan (Soll-vs-Ist-Ampel) + ergonomische Schichtregeln.
 - **[[Arbeitsschutz Nachweise]]** — Nachweis-mit-Frist (Unterweisung/Vorsorge/Erste Hilfe/Brandschutz/BEM) mit Fälligkeits-Ampel.
+- **[[Praevention]]** — kassenfinanzierte Prävention (§5 SGB XI) je Handlungsfeld + Verwendungsnachweis.
 - **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
   („Bürokratie ist die Spezifikation").
 - **[[Norm Recherche Backlog]]** — Tiefenrecherche 2026-06: Arbeitsschutz, §113c-Betreuungsschlüssel,
