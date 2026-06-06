@@ -47,6 +47,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
   Wareneingang/Verbrauch buchen automatisch (Lager ↔ Aufwandskonto), Unterbestand markiert.
+- **[[Budgets]]** — generische Budget-Setzungen (ein Muster für Hauptbuch- und Treuhand-Budgets): Monatslimit mit
+  Warn-/Sperr-Ampel, greift beim Buchen.
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
