@@ -34,6 +34,11 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Meldepflicht-Verfolgung (§ 23 / §§ 6/7 IfSG).
 - **[[Fortbildungsplan]]** — Pflicht-Themen-Matrix mit Auffrischungs-Ampel (QPR QB6): macht die
   Fortbildungspflicht des Trägers je Mitarbeiter:in operativ.
+- **[[Bundesland Heimrecht]]** — föderales Heimrecht: Bundesland automatisch aus der Einrichtungs-Adresse →
+  Landesheimgesetz (16 Länder) + Personalbemessungs-Defaults in drei Schichten (Bund → Land → Träger).
+- **[[Energiebarometer]]** — freiwilliges, anonymes Team-Energiebarometer (§ 26 BDSG/§ 87 BetrVG): nur aktueller
+  Wert, kein Verlauf, anonymer Hausschnitt mit k-Anonymität.
+- **[[Freie Hauptbuchung]]** — generischer Buchungssatz „Soll an Haben" direkt im Hauptbuch (GoB/PBV).
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
