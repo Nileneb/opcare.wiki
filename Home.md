@@ -10,6 +10,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 
 - **[[Track A FHIR ULB MIO]]** — Daten-Konformität: Gap-Analyse gegen den Pflegeüberleitungs-MIO,
   umgesetzte Phasen, Screenshots der Oberfläche.
+- **[[Dienstplan Arbeitsrecht]]** — Wochen-Dienstplan mit arbeitsrechtlicher Live-Prüfung (ArbZG):
+  editierbares Regelwerk mit Gesetzeslinks + dokumentierte § 14-Begründungen für zwingende Abweichungen.
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
 
 ## Aktueller Stand (Track A — Daten-Konformität)
