@@ -19,6 +19,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Arbeitsschutz/Hauswirtschaft/Haustechnik/Heimrecht) mit Erfüllungsgrad + Gesetzeslinks.
 - **[[Haustechnik Instandhaltung]]** — Mängelmeldungen + Wartungsplan mit Prüffristen (DIN 31051);
   erste Vision-Stufe über die Pflege hinaus, wiederverwendbares Ticket-Muster.
+- **[[Medizinprodukte]]** — Bestandsverzeichnis + Medizinproduktebuch (MPBetreibV § 13/§ 14) mit
+  STK/MTK-Prüffristen-Ampel, Einweisungen und Vorkommnissen (BfArM).
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
