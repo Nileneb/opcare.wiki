@@ -25,6 +25,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Wareneingang/Verbrauch buchen automatisch (Lager ↔ Aufwandskonto), Unterbestand markiert.
 - **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
   („Bürokratie ist die Spezifikation").
+- **[[Norm Recherche Backlog]]** — Tiefenrecherche 2026-06: Arbeitsschutz, §113c-Betreuungsschlüssel,
+  positive Schichtregeln, MinIO-Datei-Upload, Top-10-Audit-Lücken (Specs für den weiteren Ausbau).
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
 
 ## Aktueller Stand (Track A — Daten-Konformität)
