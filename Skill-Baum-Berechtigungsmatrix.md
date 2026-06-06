@@ -43,3 +43,18 @@ implementiert, getestet und unter **Skill-Baum / Berechtigungen / Beauftragte** 
 
 ### Beauftragten-Register (`/personal/beauftragte`)
 ![Beauftragten-Register](beauftragte.png)
+
+---
+
+## Recherche: Zuständigkeit & reglementierte Berufe (2026-06-06)
+
+- **IHK ist NICHT zuständig** für Pflege-Qualifikationen — das ist Bundesrecht (PflBG/PflAPrV) mit staatlicher
+  Prüfung durch Landesbehörden. IHK nur für kaufmännische Aufstiegsfortbildung (Fachwirt:in/Betriebswirt:in
+  Gesundheits- und Sozialwesen, AEVO) → im Katalog als optionale Zusatzqualifikation `fachwirt_gesundheit_ihk`.
+- Korrekter Begriff: **reglementierte Berufe** (EU-RL 2005/36/EG). Es gibt **keine** zentrale, maschinenlesbare
+  „Berechtigungstabelle" — „wer darf was" verteilt sich auf § 4 PflBG (Vorbehalt), G-BA HKP-/§ 63-Richtlinie,
+  das **BEEP-Gesetz ab 1.1.2026** (eigenständige Heilkunde: Wunde/Diabetes/Demenz), § 132a SGB V und Landesrecht.
+  → opcare pflegt den Katalog **kuratiert** (datengetriebene Defaults), nicht aus einer Behörden-API.
+- **Skill-Baum erweitert** um die gängigen anerkannten Qualifikationen (DKG-Fachweiterbildungen, DDG-Diabetes,
+  DGCC-Case-Management, DGEM-Ernährung, Bobath, Validation, DNQP-Beauftragte, Einrichtungsleitung, IHK-Fachwirt,
+  B.Sc. heilkundlich). Voraussetzungen als DAG. Details: Repo `docs/pflege-qualifikationen-zustaendigkeit.md`.
