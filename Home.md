@@ -14,6 +14,7 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   editierbares Regelwerk mit Gesetzeslinks + dokumentierte § 14-Begründungen für zwingende Abweichungen.
 - **[[Mitarbeiterverwaltung]]** — vollständige Personalakte (Personalfragebogen, verschlüsselt) 1:1 am
   Benutzer, gekoppelt an Rollen + Dienstplan-Pensum.
+- **[[Arbeitszeiterfassung]]** — Kommen/Gehen stempeln + Wochen-Ist-vs-Soll, Team-Übersicht (BAG/EuGH).
 - **[[QM-Norm-Checkliste]]** — alle Normen als datengetriebene Checkliste (QPR QB1–6 + Hygiene/DSGVO/
   Arbeitsschutz/Hauswirtschaft/Haustechnik/Heimrecht) mit Erfüllungsgrad + Gesetzeslinks.
 - **[[Haustechnik Instandhaltung]]** — Mängelmeldungen + Wartungsplan mit Prüffristen (DIN 31051);
