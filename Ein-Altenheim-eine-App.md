@@ -26,7 +26,7 @@ Re-Design.
 | Qualitätsmanagement | DIN EN 15224, § 113 SGB XI, MD-QPR | ✅ QS-Indikatoren + QM-Norm-Checkliste |
 | Hauswirtschaft/Küche | LMHV/HACCP, DIN 10506, LMIV-Allergene | ✅ Diät-/Allergen-Sicht + Speiseplan |
 | Haustechnik/FM | DIN 31051, DGUV V3, TrinkwV | ✅ Mängelmeldungen + Wartungsplan |
-| Soziale Betreuung | § 43b SGB XI | 🟡 (QM-Checkliste QB3) |
+| Soziale Betreuung | § 43b SGB XI | ✅ Angebote + Teilnahme-Nachweis je Bewohner |
 | Verwaltung/Geschäftsführung | WTG, Pflegesatz § 85 SGB XI, Jahresreports | 🟡 (KPIs + QM-Checkliste) |
 
 > **Zielstatus:** *strukturell erreicht* — jede Abteilung + Norm ist abbildbar: über die **QM-Norm-Checkliste**
