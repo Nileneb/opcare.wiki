@@ -12,6 +12,10 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   umgesetzte Phasen, Screenshots der Oberfläche.
 - **[[Dienstplan Arbeitsrecht]]** — Wochen-Dienstplan mit arbeitsrechtlicher Live-Prüfung (ArbZG):
   editierbares Regelwerk mit Gesetzeslinks + dokumentierte § 14-Begründungen für zwingende Abweichungen.
+- **[[Mitarbeiterverwaltung]]** — vollständige Personalakte (Personalfragebogen, verschlüsselt) 1:1 am
+  Benutzer, gekoppelt an Rollen + Dienstplan-Pensum.
+- **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
+  („Bürokratie ist die Spezifikation").
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
 
 ## Aktueller Stand (Track A — Daten-Konformität)
