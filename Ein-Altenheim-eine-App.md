@@ -22,12 +22,16 @@ Re-Design.
 | Abteilung | Norm | Status |
 |---|---|---|
 | Pflege + Datenaustausch | SGB XI, DNQP, FHIR/ÜLB | ✅ Kern |
-| Personal & Lohn | Personalfragebogen, ArbZG, SGB IV, ELStAM | ✅ Stammakte + Dienstplan |
-| Qualitätsmanagement | DIN EN 15224, § 113 SGB XI, MD-QPR | 🟡 → **DIN/QM-Checkliste nächstes** |
-| Hauswirtschaft/Küche | LMHV/HACCP, DIN 10506, LMIV-Allergene | 🔴 (Allergien existieren) |
-| Haustechnik/FM | DIN 31051, DGUV V3, TrinkwV | 🔴 (Reparatur-Tickets) |
-| Soziale Betreuung | § 43b SGB XI | 🔴 |
-| Verwaltung/Geschäftsführung | WTG, Pflegesatz § 85 SGB XI, Jahresreports | 🟡 (KPIs da) |
+| Personal & Lohn | Personalfragebogen, ArbZG, SGB IV, ELStAM | ✅ Stammakte + Dienstplan + Zeiterfassung |
+| Qualitätsmanagement | DIN EN 15224, § 113 SGB XI, MD-QPR | ✅ QS-Indikatoren + QM-Norm-Checkliste |
+| Hauswirtschaft/Küche | LMHV/HACCP, DIN 10506, LMIV-Allergene | ✅ Diät-/Allergen-Sicht + Speiseplan |
+| Haustechnik/FM | DIN 31051, DGUV V3, TrinkwV | ✅ Mängelmeldungen + Wartungsplan |
+| Soziale Betreuung | § 43b SGB XI | 🟡 (QM-Checkliste QB3) |
+| Verwaltung/Geschäftsführung | WTG, Pflegesatz § 85 SGB XI, Jahresreports | 🟡 (KPIs + QM-Checkliste) |
+
+> **Zielstatus:** *strukturell erreicht* — jede Abteilung + Norm ist abbildbar: über die **QM-Norm-Checkliste**
+> (jede Norm = ein Katalog-Eintrag, deckt alle 12 Bereiche ab) und über **operative Module** dort, wo es
+> klares Outcome gibt. Neue Norm = ein Eintrag, kein Re-Design.
 
 ## Querschnitt (eine App für alles)
 
@@ -36,8 +40,8 @@ Reparatur-Tickets · Allergen-Sicht Küche (LMIV) · Jahresreports GF — jeweil
 
 ## Roadmap (jede Stufe voll verdrahtet)
 
-1. **DIN/QM-Checkliste** im Quality-Modul — Nebenprodukt: die vollständige Abteilungs- + Pflichtdaten-Liste
-2. Facility-Tickets (DIN 31051) · 3. Catering/Allergene (LMIV) · 4. Arbeitszeit-Ist (EuGH/BAG) ·
-   5. Messaging/Video · 6. Lohn-/Steuerexport (DEÜV/ELSTER)
+1. ✅ **DIN/QM-Checkliste** (Quality) — Nebenprodukt: die vollständige Abteilungs- + Pflichtdaten-Liste
+2. ✅ Facility-Tickets (DIN 31051) · 3. ✅ Catering/Allergene (LMIV) · 4. ✅ Arbeitszeit-Ist (EuGH/BAG) ·
+   5. Messaging/Video · 6. Lohn-/Steuerexport (DEÜV/ELSTER, aus eigenen Repos)
 
 Details im Repo: `docs/vision-ein-altenheim-eine-app.md`.
