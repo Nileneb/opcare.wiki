@@ -17,6 +17,16 @@ Tagen nicht planbar. Die PDL (Planungsrecht) kann auch für andere melden.
   nach harter Prüfung (kein Doppeldienst am selben Tag, § 3 ArbZG Wochenhöchstarbeitszeit ≤ 48 h). Sonst Ablehnung.
 - Eigene Anfragen lassen sich zurückziehen.
 
+### Qualifikations-Matching
+Eine **Fachkraft-Vertretung erfordert eine Fachkraft** — gibt eine Fachkraft ihren Dienst ab, kann ihn nur eine
+andere Fachkraft übernehmen; eine Hilfskraft sieht „nicht übernehmbar". So bleibt die Fachkraftquote gewahrt.
+
+### Push-Benachrichtigung
+Eine Krankmeldung mit offenen Diensten benachrichtigt die Leitung sofort — In-App-Glocke im Header (database) plus
+Push via Reverb (broadcast). Die Glocke verlinkt direkt in die Tauschbörse.
+
+![Benachrichtigungs-Glocke](benachrichtigung-glocke.png)
+
 ## Mindest-Fachkraftquote (Auto-Generator)
 
 Der [[Auto Dienstplan]]-Generator erzwingt je Schicht eine Mindest-Fachkraftzahl
