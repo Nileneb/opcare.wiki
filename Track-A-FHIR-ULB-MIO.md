@@ -11,22 +11,31 @@ ein generisches Assessment-/Instrument-System + einen Vitalwert-Store + einen co
 Status-Observation-Katalog. Codierte Einzelwerte → Katalog-Eintrag (kein neues Table); Score-Panels →
 Instrument seeden; eigene Ressourcentypen → eigener Mapper.
 
-## Umgesetzte Sektionen (13)
+## ÜLB-konforme Composition (7 Sektionen)
 
-| ÜLB-Sektion | OPCare-Quelle | FHIR-Ressource |
+Das Document-Bundle ist **voll `KBV_PR_MIO_ULB_Bundle`-konform**. Das Sektions-Slicing ist **closed** +
+per `code.coding` diskriminiert — **nur `pflegegrad` ist Pflicht**, alle anderen Sektionen optional. Jede
+Sektion hat ein fixes Profil, eine fixe `code.coding` und einen fixen `section.title`; `section.text` ist
+verboten (Verlauf → `Composition.text`-Narrativ).
+
+| ÜLB-Sektion (Slice) | OPCare-Quelle | FHIR-Wrapper → Leaf |
 |---|---|---|
-| Diagnosen | ResidentDiagnosis (ICD-10-GM) | Condition |
-| Allergien | ResidentAllergy | AllergyIntolerance |
-| Medikation | Prescription (PZN/ATC) | MedicationStatement |
-| Pflegeplan | CareMeasure | CarePlan |
-| Vitalwerte | VitalReading (inkl. Körpergröße) | Observation (LOINC) |
-| Funktionsbeurteilungen | Barthel-Index (Assessment) | Observation survey + hasMember |
-| Bewusstsein / Kontinenz / Ernährung / Atmung | StatusObservation-Katalog | Observation (SNOMED) |
-| Medizinprodukte | ResidentDevice | Device |
-| Angehörige | ResidentContact | RelatedPerson |
-| Verlauf | CareReport | Composition-Narrativ |
+| `pflegegrad` (Pflicht) | Resident.pflegegrad | **Care_Level**-Observation (Beantragungsstatus, OPS) |
+| `vitalparameter` | VitalReading | **DiagnosticReport** → Vital-Observations (7 Arten) |
+| `probleme` | ResidentDiagnosis (ICD-10-GM) | **Presence_Problems** → Condition |
+| `allergienUndUnvertraeglichkeiten` | ResidentAllergy | **Presence_Allergies** → AllergyIntolerance |
+| `medikationsplan` | Prescription | **Information_Medicines** → MedicationStatement + Medication |
+| `funktionsbeurteilungen` | Barthel-Index (Assessment) | **Presence_Functional_Assessment** → Assessment_Free |
+| `pflegerischeMassnahme` | CareMeasure | **Procedure** (je Maßnahme) |
 
-Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5.0` → **0 errors**.
+Dazu die dokumentierende Einheit (Organization/Practitioner/PractitionerRole) + ÜLB-Patient.
+
+Validierung (CI, **blockierend**): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5.0` +
+`kbv.mio.ueberleitungsbogen#1.0.0` → **0 errors**, plus expliziter `-profile KBV_PR_MIO_ULB_Bundle`-Check.
+
+**Optionaler Backlog** (alle Sektionen optional, Bundle bereits konform): Status-Beobachtungen
+(Orientierung/Ernährung/Atmung/Kontinenz, je eigenes Profil), Medizinprodukte (Basis-`Device` +
+DeviceUseStatement), Angehörige (keine ÜLB-Composition-Sektion).
 
 ## Phase 6 — ÜLB-Vollkonformität (iterativ)
 
@@ -50,21 +59,22 @@ Validierung (CI): amtlicher HL7-Validator gegen FHIR R4 + `de.basisprofil.r4#1.5
 - **Schritt 7 (erledigt):** **MedicationStatement + Medication** (medicationReference statt inline).
 - **Konform (im Gate erzwungen):** Patient, Condition, AllergyIntolerance, Device, MedicationStatement+Medication,
   Vital-Observations (7), Organization/Practitioner/PractitionerRole.
-- **Schritt 8 (final, GROSSER BLOCK — präzise charakterisiert, bewusst nicht halbfertig geclaimt):**
-  **Composition + Bundle**. Empirisch geprüft: die ÜLB-Composition referenziert **nicht** die Blatt-Ressourcen
-  direkt, sondern verlangt eine eigene **Sektions-Wrapper-Schicht** —
-  - `vitalparameter` → **DiagnosticReport** (bündelt die Vital-Observations)
-  - `allergien`/`funktionsbeurteilungen`/`medizinprodukte`/Kontinenz/Atmung → je eigene **Presence-/Wrapper-Observation**
-  - `pflegerischeMassnahme` → **Procedure** (nicht CarePlan)
-  - `pflegegrad` → Care_Level-Observation **mit Beantragungsstatus-Extension**; Sektionstitel **fix**, Slicing geschlossen.
+- **Schritt 8 (FINAL, ERREICHT): Composition + Bundle voll ÜLB-konform (0 errors).**
+  **Schlüssel-Erkenntnis:** das Composition-Sektions-Slicing ist **closed** + per `code.coding` diskriminiert —
+  **nur `pflegegrad` ist Pflicht (min=1)**, alle 40 anderen Sektionen optional. Das reduziert den vermeintlich
+  „großen Block" auf einen erreichbaren Spine + optionale Wrapper (statt ≈10 Pflicht-Mapper). Jede Sektion:
+  fixes Profil + fixe `code.coding` + **fixer `section.title`** (z. B. „Vitalzeichen und Körpermaße");
+  `section.text` verboten → Verlauf ins `Composition.text`-Narrativ; `Composition.type` fix SNOMED 721919000.
+  - `pflegegrad` → **Care_Level** (Pflicht-Ext Beantragungsstatus; OPS-Wert + Pflegegradstatus bei Grad, obs-9/-11)
+  - `vitalparameter` → **DiagnosticReport** über die konformen Vital-Observations
+  - `probleme`/`allergien`/`medikationsplan`/`funktionsbeurteilungen` → **generischer Presence/Information-Mapper**
+    (`naehereInformationen`-Ext → Condition/AllergyIntolerance/MedicationStatement/Assessment_Free)
+  - `pflegerischeMassnahme` → **Procedure** (code.text, `status` fix `completed`)
 
-  Das ist ≈10 neue Mapper + DiagnosticReport/Procedure — vergleichbar mit dem gesamten Blatt-Aufwand. Wurde
-  empirisch validiert und **sauber zurückgerollt** (Gate bleibt grün, 0 errors), bleibt als nächster großer Block.
-  Die generische Composition (deutsche Titel) bleibt bis dahin valides FHIR.
-- **Gemessenes Gap (Bundle-Ebene):** `Bundle.meta` (ÜLB verlangt `meta.profile`) + Constraint
-  „genau eine ÜLB-konforme Composition". Jeder Fehler ist ein Tor zu tieferen Anforderungen
-  (meta.profile je Ressource → KBV-Basisprofile → Slices/Identifier).
-- **Reihenfolge:** Inhalte konform machen → dann `meta.profile` sektionsweise claimen.
+  Wichtig: `Assessment_Free.performer` akzeptiert nur **Practitioner** (nicht PractitionerRole). Document-
+  Reachability: nicht wrappbare Leaves liegen nicht mehr lose im Bundle.
+- **Reihenfolge-Muster:** Profil introspizieren (fixe code.coding/title, value-ValueSet) → Wrapper + Leaf →
+  Kandidat gegen ÜLB-IG iterieren → Sektion in `CompositionMapper::SECTIONS` + Exporter verdrahten → Gate.
 - **Tooling-Hinweis:** `kbv.basis 1.3.0` erzeugt im aktuellen Validator einen bekannten Snapshot-Fehler
   (`Same id 'Observation.dataAbsentReason'`) — KBV/Validator-Inkompatibilität, nicht unsere Daten.
 
