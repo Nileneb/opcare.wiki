@@ -14,6 +14,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   editierbares Regelwerk mit Gesetzeslinks + dokumentierte § 14-Begründungen für zwingende Abweichungen.
 - **[[Mitarbeiterverwaltung]]** — vollständige Personalakte (Personalfragebogen, verschlüsselt) 1:1 am
   Benutzer, gekoppelt an Rollen + Dienstplan-Pensum.
+- **[[QM-Norm-Checkliste]]** — alle Normen als datengetriebene Checkliste (QPR QB1–6 + Hygiene/DSGVO/
+  Arbeitsschutz/Hauswirtschaft/Haustechnik/Heimrecht) mit Erfüllungsgrad + Gesetzeslinks.
 - **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
   („Bürokratie ist die Spezifikation").
 - **[[Roadmap]]** — die drei Tracks (Daten / Security / TI-Anbindung) + Domäne, jetzt vs. aufgeschoben.
