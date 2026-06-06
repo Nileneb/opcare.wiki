@@ -27,3 +27,19 @@ vorhandenen Bausteinen (Nachweis-mit-Frist-Ampel, Datei-Upload). Volldoku im Rep
 Ein Muster — „Katalog → Person-Zuordnung mit Frist → Berechtigungs-/Delegationsprüfung" — für Pflege, Haustechnik,
 Küche, Verwaltung. Nutzt die Querschnitts-Bausteine [[Arbeitsschutz Nachweise]] (Frist-Ampel) und [[Dokumente Dateien]]
 (Nachweis-Dokumente). Teil der [[Norm Recherche Backlog]]-Linie.
+
+---
+
+## ✅ Umgesetzt (2026-06-06): Schritte 1–4
+
+Skill-Baum, Berechtigungsmatrix (`Befugnis`-Service), generische Delegation und Beauftragten-Register sind
+implementiert, getestet und unter **Skill-Baum / Berechtigungen / Beauftragte** (Leitungs-Nav) erreichbar.
+
+### Skill-Baum (`/personal/kompetenzen`)
+![Skill-Baum](skill-baum.png)
+
+### Berechtigungsmatrix + Delegation (`/personal/berechtigungen`)
+![Berechtigungsmatrix](berechtigungen.png)
+
+### Beauftragten-Register (`/personal/beauftragte`)
+![Beauftragten-Register](beauftragte.png)
