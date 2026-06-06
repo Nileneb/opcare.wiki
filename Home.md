@@ -25,6 +25,9 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   betroffene Abteilung weiterleiten — anonym oder namentlich, je nach Wahl des Melders; Bereichsrolle wird benachrichtigt.
 - **[[Gremien Heimbeirat]]** — Heimbeirat/Bewohnervertretung (HeimmwV, § 10 WBVG), Qualitätszirkel (§ 113 SGB XI)
   und Arbeitsschutzausschuss (§ 11 ASiG) mit Wahlperioden- und Sitzungs-Ampel.
+- **[[Vertretung Betreuungsrecht]]** — rechtliche Vertretung mit Aufgabenkreisen (§§ 1814 ff. BGB), read-only
+  Vertreter-Portal, Pflicht-mit-Frist (§ 1863 Bericht) und Ereignis-Workflow (§ 1821: MD-Begutachtung,
+  Heilbehandlung, Krankenhaus, Heimvertrag, Briefwahl → aufgabenkreis-gefilterte Benachrichtigung).
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
