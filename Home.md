@@ -23,6 +23,7 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 - **[[Buchhaltung Warenwirtschaft]]** — doppelte Buchführung (Soll/Haben) + Warenwirtschaft je Abteilung:
   Wareneingang/Verbrauch buchen automatisch (Lager ↔ Aufwandskonto), Unterbestand markiert.
+- **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
 - **[[Ein Altenheim eine App]]** — Langfrist-Vision: Abteilungs-/Norm-/Daten-Landkarte + Staged Roadmap
   („Bürokratie ist die Spezifikation").
 - **[[Norm Recherche Backlog]]** — Tiefenrecherche 2026-06: Arbeitsschutz, §113c-Betreuungsschlüssel,
