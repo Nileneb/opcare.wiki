@@ -4,10 +4,11 @@ Was kostet es, opcare und seine TI-Module offiziell/zulassungsfähig zu betreibe
 (Betreiber, der opcare nutzt) und **Hersteller** (opcare als Software offiziell machen). Stand 2026, Beträge netto,
 Spannen wo keine Listenpreise öffentlich sind. **Ehrlich gekennzeichnet, wo Zahlen nicht öffentlich sind.**
 
-> **Kern-Erkenntnis:** Für die **Einrichtung** deckt die **TI-Pauschale** der GKV (max. ~223 €/Monat, 2025) die
-> laufenden TI-Kosten bei Vollausstattung **weitgehend → Nettokosten nahe 0**. Für **opcare als Hersteller** ist der
-> relevante Weg die **ISiP-Bestätigung** (Pflege-Primärsystem) — **DiPA ist irrelevant** (das sind Patienten-Apps,
-> keine Einrichtungssoftware).
+> **Kern-Erkenntnis:** (1) Die **TI-Anbindung tatsächlich zu bauen** ist **Dev-Aufwand, keine Lizenzgebühr** —
+> gematik liefert SDKs/Profile/Test-Suiten open-source ([github.com/gematik](https://github.com/gematik), s. Sicht 2a).
+> (2) Für die **Einrichtung** deckt die **TI-Pauschale** der GKV (max. ~223 €/Monat) die laufenden Kosten bei
+> Vollausstattung weitgehend. (3) Der einzige echte Hersteller-Gebührenposten ist die **Zulassung am Ende**
+> (ISiP-Bestätigung fürs Pflege-Primärsystem) — **DiPA ist irrelevant** (Patienten-Apps, keine Einrichtungssoftware).
 
 ## Berechtigungsweg (Pflege)
 
@@ -40,6 +41,26 @@ nur noch ECC-Karten (G2.1)** — Pflichtaustausch bestehender Karten.
 | **= Nettobelastung** | **~0 bis leicht negativ** | bei Vollausstattung gedeckt |
 
 Bei Nicht-Nutzung aller Pflichtanwendungen (VSDM/ePA/KIM/eMP/eRezept) wird die Pauschale **halbiert oder entfällt**.
+
+## Sicht 2a — TI-Anbindung tatsächlich BAUEN (gematik GitHub: Bausteine sind frei)
+
+Damit die TI-Optionen in opcare nicht nur vorhanden, sondern **nutzbar** sind, braucht es die echte Anbindung an
+die TI-Fachdienste. **gematik legt die Bausteine open-source auf [github.com/gematik](https://github.com/gematik)** —
+d. h. die Anbindung ist **Entwickler-Integrationsaufwand (Personentage), keine Lizenzgebühr.** Repos je opcare-Track:
+
+| Track | Was opcare braucht | gematik-Repo (frei) |
+|---|---|---|
+| **TI 2.0 / ZETA-Guard** (C0 gebaut) | Client gegen ZETA-Guard-API | **`zeta-sdk`** (Kotlin-Multiplatform), `zeta` (PEP/PDP-Referenz), `zeta-guard-ngx-pep` |
+| ZETA lokal testen (ohne Live-Fachdienst) | Mock-Token + Test-Fachdienst + Suite | **`popp-token-generator`**, **`zeta-testfachdienst`**, **`zeta-tiger-testsuite`** |
+| **ePA für alle** | FHIR-Profile + VAU-Verschlüsselung | `ePA-Basic`/`ePA-Medication`/`ePA-XDS-Document`, **`lib-vau`** (Java), `api-ePA-Testtreiber` |
+| **E-Rezept** | FHIR-Interface + Beispiele | **`api-erp`**, `eRezept-Examples` |
+| **VSDM** | Profile/OpenAPI | `spec-VSDM2` |
+| **Validierung + Zulassungs-Tests** | Ressourcen validieren, Approval prüfen | **`app-referencevalidator`**, **`app-PkiTestsuite`**, Test-Framework **TIGER** |
+
+→ Die ZETA-Anbindung lässt sich mit `zeta-sdk` + `popp-token-generator` + `zeta-testfachdienst` **lokal komplett
+bauen und testen, bevor irgendeine Gebühr fällig wird**. Der echte Kostentreiber ist der **Eigenentwicklungs-Aufwand**
+(Integration dieser SDKs/Profile in opcare), plus Test-Karten (SMC-B-Test ~77 €/J) + RU-Zugang (Test-Hub kostenlos),
+plus am Ende die einmalige Zulassung (unten).
 
 ## Sicht 2 — opcare als Hersteller offiziell machen (relevant: ISiP-Bestätigung)
 
