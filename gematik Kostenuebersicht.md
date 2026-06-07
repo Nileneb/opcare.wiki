@@ -51,7 +51,7 @@ d. h. die Anbindung ist **Entwickler-Integrationsaufwand (Personentage), keine L
 | Track | Was opcare braucht | gematik-Repo (frei) |
 |---|---|---|
 | **TI 2.0 / ZETA-Guard** (C0 gebaut) | Client gegen ZETA-Guard-API | **`zeta-sdk`** (Kotlin-Multiplatform), `zeta` (PEP/PDP-Referenz), `zeta-guard-ngx-pep` |
-| ZETA lokal testen (ohne Live-Fachdienst) | Mock-Token + Test-Fachdienst + Suite | **`popp-token-generator`**, **`zeta-testfachdienst`**, **`zeta-tiger-testsuite`** |
+| ZETA lokal testen (ohne Live-Fachdienst) | Mock-Token + Test-Fachdienst + Suite | **`zeta-testfachdienst`** ✅ angebunden (opcare-Client spricht live dagegen, Port 8082), `popp-token-generator`, `zeta-tiger-testsuite` |
 | **ePA für alle** | FHIR-Profile + VAU-Verschlüsselung | `ePA-Basic`/`ePA-Medication`/`ePA-XDS-Document`, **`lib-vau`** (Java), `api-ePA-Testtreiber` |
 | **E-Rezept** | FHIR-Interface + Beispiele | **`api-erp`**, `eRezept-Examples` |
 | **VSDM** | Profile/OpenAPI | `spec-VSDM2` |
