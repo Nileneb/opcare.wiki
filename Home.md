@@ -58,6 +58,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   (DSGVO-lokal) → bestätigter FIFO-Wareneingang (standalone/gegen Bestellung).
 - **[[Datenimport]]** — Mandanten-Onboarding: CSV → editierbares Spalten-Mapping → Artikel-Matching (anlegen/mergen,
   Dedup) → bewerteter Anfangsbestand (FIFO, EBK/Verbindlichkeit). Erhebt den Matching-Index zum WaWi-Fundament.
+- **[[Vision Regalzaehlung]]** — Regalfoto → YOLO-Zählung (externes Vision-MCP, gestrippt aus stockpilot) →
+  ProductLabel-Mapping → bestätigter `Inventurposition.ist_menge`. Labeling/Training hinter Inbetriebnahme-Schalter.
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
