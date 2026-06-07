@@ -8,6 +8,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 
 ## Seiten
 
+- **[[gematik Kostenuebersicht]]** — was je TI-Modul kostet (SMC-B, eHBA, TIaaS, KIM, ePA) und was es kostet,
+  opcare offiziell zu machen (ISiP-Bestätigung); Einrichtung vs. Hersteller, TI-Pauschale, DiPA irrelevant.
 - **[[Track A FHIR ULB MIO]]** — Daten-Konformität: Gap-Analyse gegen den Pflegeüberleitungs-MIO,
   umgesetzte Phasen, Screenshots der Oberfläche.
 - **[[Dienstplan Arbeitsrecht]]** — Wochen-Dienstplan mit arbeitsrechtlicher Live-Prüfung (ArbZG):
