@@ -54,6 +54,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
 - **[[WaWi Normen]]** — vier Normbereiche auf der FIFO-Spine: Charge/MHD-Rückverfolgung + Lieferanten
   (Art. 18 VO 178/2002), Pflegehilfsmittel-Verbrauch (§ 40 SGB XI, ehrlich: nur ambulant), Gefahrstoffverzeichnis
   (§ 6 GefStoffV, GHS/SDB), Beschaffung/Bestellwesen (Wareneingang gegen Bestellung).
+- **[[Lieferschein Capture]]** — KI-WaWi: Foto Lieferschein → VLM-Positionen → lokales Embedding-Artikel-Matching
+  (DSGVO-lokal) → bestätigter FIFO-Wareneingang (standalone/gegen Bestellung).
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
