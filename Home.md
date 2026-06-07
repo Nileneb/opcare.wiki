@@ -56,6 +56,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   (§ 6 GefStoffV, GHS/SDB), Beschaffung/Bestellwesen (Wareneingang gegen Bestellung).
 - **[[Lieferschein Capture]]** — KI-WaWi: Foto Lieferschein → VLM-Positionen → lokales Embedding-Artikel-Matching
   (DSGVO-lokal) → bestätigter FIFO-Wareneingang (standalone/gegen Bestellung).
+- **[[Datenimport]]** — Mandanten-Onboarding: CSV → editierbares Spalten-Mapping → Artikel-Matching (anlegen/mergen,
+  Dedup) → bewerteter Anfangsbestand (FIFO, EBK/Verbindlichkeit). Erhebt den Matching-Index zum WaWi-Fundament.
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
