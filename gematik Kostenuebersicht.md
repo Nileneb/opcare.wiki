@@ -55,7 +55,7 @@ d. h. die Anbindung ist **Entwickler-Integrationsaufwand (Personentage), keine L
 | **ePA für alle** | FHIR-Profile + VAU-Verschlüsselung | `ePA-Basic`/`ePA-Medication`/`ePA-XDS-Document`, **`lib-vau`** (Java), `api-ePA-Testtreiber` |
 | **E-Rezept** | FHIR-Interface + Beispiele | **`api-erp`**, `eRezept-Examples` |
 | **VSDM** | Profile/OpenAPI | `spec-VSDM2` |
-| **Validierung + Zulassungs-Tests** | Ressourcen validieren, Approval prüfen | **`app-referencevalidator`**, **`app-PkiTestsuite`**, Test-Framework **TIGER** |
+| **Validierung + Zulassungs-Tests** | Ressourcen validieren, Approval prüfen | **`app-referencevalidator`** ✅ integriert (opcare FHIR **6/6 konform**, offline), `app-PkiTestsuite` (Fachdienst-Tests, n/a), **TIGER** |
 
 → Die ZETA-Anbindung lässt sich mit `zeta-sdk` + `popp-token-generator` + `zeta-testfachdienst` **lokal komplett
 bauen und testen, bevor irgendeine Gebühr fällig wird**. Der echte Kostentreiber ist der **Eigenentwicklungs-Aufwand**
