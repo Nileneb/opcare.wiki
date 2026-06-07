@@ -51,6 +51,7 @@ Nach Themen aufgeklappt:
 
 - **[[Haustechnik Instandhaltung]]** — Mängelmeldungen + Wartungsplan mit Prüffristen (DIN 31051); wiederverwendbares Ticket-Muster.
 - **[[Medizinprodukte]]** — Bestandsverzeichnis + Medizinproduktebuch (MPBetreibV § 13/§ 14) mit STK/MTK-Prüffristen-Ampel, Einweisungen und Vorkommnissen (BfArM).
+- **[[Trinkwasser Legionellen]]** — Legionellen-Untersuchungspflicht für Großanlagen (TrinkwV 2023 § 31): Probenahmestellen, jährliche Frist-Ampel, Maßnahmenwert 100 KbE/100 ml + § 51-Workflow (Maßnahme + Gesundheitsamt-Anzeige).
 - **[[Hygiene MRE]]** — Hygieneplan (Dokument-mit-Freigabe) + MRE-/Infektions-Surveillance je Bewohner mit Meldepflicht-Verfolgung (§ 23 / §§ 6/7 IfSG).
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
