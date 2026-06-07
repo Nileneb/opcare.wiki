@@ -35,8 +35,13 @@ Bewohnerbezogener Verbrauch „zum Verbrauch bestimmter Pflegehilfsmittel" (PG 5
 
 Gesetzliches Verzeichnis je Gefahrstoff mit den fünf Pflichtangaben (Bezeichnung, CLP-Einstufung/H-Sätze,
 Mengenbereich, Arbeitsbereiche, SDB-Verweis inkl. Versionsdatum). Compliance-maximal zusätzlich: Signalwort,
-GHS-Piktogramme, P-Sätze, Lagerort, Betriebsanweisung (§ 14 GefStoffV). Das SDB-PDF wird als Media archiviert und
-tenant-scoped + signiert ausgeliefert.
+GHS-Piktogramme, P-Sätze, Lagerort, Betriebsanweisung. Das SDB-PDF wird als Media archiviert und tenant-scoped +
+signiert ausgeliefert.
+
+**§ 14 GefStoffV — Betriebsanweisung (ergänzt):** je Gefahrstoff eine **druckbare Betriebsanweisung** (TRGS-555-Layout)
+— aus den Verzeichnis-Daten generiert plus die Abschnitte Schutzmaßnahmen / Verhalten bei Störungen / Erste Hilfe /
+Entsorgung. Browser-Druck (`@media print`), verlinkt aus dem Verzeichnis (`/gefahrstoffe/{artikel}/betriebsanweisung`).
+§ 14 Abs. 2 (jährliche Unterweisung) als Verweis auf die Arbeitsschutz-Nachweise.
 
 ## Beschaffung / Bestellwesen
 
