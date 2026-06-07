@@ -49,6 +49,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Wareneingang/Verbrauch buchen automatisch (Lager ↔ Aufwandskonto), Unterbestand markiert.
 - **[[Budgets]]** — generische Budget-Setzungen (ein Muster für Hauptbuch- und Treuhand-Budgets): Monatslimit mit
   Warn-/Sperr-Ampel, greift beim Buchen.
+- **[[Inventur Bewertung]]** — FIFO-Vorratsbewertung (§ 256 HGB, Schichten-Ledger) + Inventur (§§ 240/241 HGB/PBV):
+  Soll-Ist-Zählung, Differenzbuchung, eingefrorener Bestandswert.
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
