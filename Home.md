@@ -62,6 +62,8 @@ Diese Wiki-Seiten halten **Doku + Screenshots** außerhalb des App-Codes — gut
   Dedup) → bewerteter Anfangsbestand (FIFO, EBK/Verbindlichkeit). Erhebt den Matching-Index zum WaWi-Fundament.
 - **[[Vision Regalzaehlung]]** — Regalfoto → YOLO-Zählung (externes Vision-MCP, gestrippt aus stockpilot) →
   ProductLabel-Mapping → bestätigter `Inventurposition.ist_menge`. Labeling/Training hinter Inbetriebnahme-Schalter.
+- **[[Abstimmungen Wahlen]]** — anonyme + namentliche Abstimmungen/Wahlen (Bewohner/Mitarbeitende/Gremien); echte
+  Anonymität (Stimme UUID/timestamp-frei), geheime Wahl erzwungen (§ 5 HeimmwV / § 11 MVG-EKD).
 - **[[Taschengeldkasse]]** — treuhänderische Barbetragsverwaltung (§ 27b SGB XII): Treuhandkonto je Bewohner,
   append-only Journal, Budget-Setzungen mit Warn-/Sperr-Ampel, monatliche Rechnungslegung.
 - **[[Dokumente Dateien]]** — Bewohner-Dokumente/Fotos hochladen + protokolliert freigeben (MinIO-fähig).
