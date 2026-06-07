@@ -59,8 +59,19 @@ d. h. die Anbindung ist **Entwickler-Integrationsaufwand (Personentage), keine L
 
 → Die ZETA-Anbindung lässt sich mit `zeta-sdk` + `popp-token-generator` + `zeta-testfachdienst` **lokal komplett
 bauen und testen, bevor irgendeine Gebühr fällig wird**. Der echte Kostentreiber ist der **Eigenentwicklungs-Aufwand**
-(Integration dieser SDKs/Profile in opcare), plus Test-Karten (SMC-B-Test ~77 €/J) + RU-Zugang (Test-Hub kostenlos),
-plus am Ende die einmalige Zulassung (unten).
+(Integration dieser SDKs/Profile in opcare), plus Test-Karten + RU-Zugang, plus am Ende die einmalige Zulassung (unten).
+
+**Auth lokal testen — ohne etwas zu bestellen (Research):**
+- **Test-TSL frei** (`download-test.tsl.ti-dienste.de`, kein Login). Es gibt aber **kein frei downloadbares gültiges
+  Test-SMC-B-P12**.
+- **Voller ZETA-Auth-Flow lokal grün OHNE Karte = JA, via Mock:** `zeta-sdk` erlaubt Injektion eines eigenen
+  `SubjectTokenProvider`; Software-Attestation ersetzt TPM, PoPP per `popp-token-generator` (Mock), ZETA-Guard lokal
+  aus `gematik/ZETA` (Docker). Die EINZIGE karten-abhängige Stelle (Subject-Token, Rolle-OID Pflege) wird gemockt.
+- **Echte Identität (für RU-Konformität):** physische **Test-SMC-B ~35 € im gematik-Onlineshop (KEIN Vertrag)** +
+  kostenlose **Member-ID** (`idp-registrierung@gematik.de`, ~5 Werktage). Das ist die Mindest-Außengrenze.
+- **TI 2.0 & Karte:** Konnektor entfällt; physische SMC-B wird **nicht** abrupt abgelöst — **HSM-B** / **SM-B ORG**
+  (kartenlose Software-Identität) sind 2026 **Pilot/FUT**. Die Institutions-Identität bleibt zwingend, nur die Form
+  wechselt (Karte → HSM/Software). **VPN:** klassischer IPSec-Zugangsdienst **entfällt** bei ZETA (Zero-Trust + TLS).
 
 ## Sicht 2 — opcare als Hersteller offiziell machen (relevant: ISiP-Bestätigung)
 
