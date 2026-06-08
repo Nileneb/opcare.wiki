@@ -55,6 +55,7 @@ Nach Themen aufgeklappt:
 - **[[Hygiene MRE]]** — Hygieneplan (Dokument-mit-Freigabe) + MRE-/Infektions-Surveillance je Bewohner mit Meldepflicht-Verfolgung (§ 23 / §§ 6/7 IfSG).
 - **[[Kueche Verpflegung]]** — die Küche sieht Allergien/Kostformen + Speiseplan mit LMIV-Allergenwarnung.
 - **[[HACCP Kueche]]** — HACCP-Eigenkontrolle (VO 852/2004 Art. 5): CCP-Temperaturüberwachung (Kühlung/TK/Heißhaltung) mit Tagesblatt + Abweichungs-/Korrektur-Workflow (DIN 10508).
+- **[[Reinigungsplan Kueche]]** — Reinigungs-/Desinfektionsplan (VO 852/2004 Anhang II): Aufgaben mit Intervall + Fälligkeits-Ampel + Erledigungs-Nachweis (zweite HACCP-Eigenkontroll-Säule).
 - **[[Soziale Betreuung]]** — Angebote (§ 43b SGB XI) + Teilnahme-Nachweis je Bewohner.
 </details>
 
