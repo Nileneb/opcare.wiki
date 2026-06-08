@@ -51,6 +51,7 @@ Nach Themen aufgeklappt:
 <summary><b>🏥 Hygiene, Gebäude & Verpflegung</b></summary>
 
 - **[[Haustechnik Instandhaltung]]** — Mängelmeldungen + Wartungsplan mit Prüffristen (DIN 31051); wiederverwendbares Ticket-Muster.
+- **[[Brandschutz]]** — Brandschutz-Organisation (§ 10 ArbSchG / ASR A2.2/A2.3 / DIN 14096): Brandschutzordnung (Revisions-Ampel), Begehungs-Eigenkontrolle mit Mängel-Workflow + Räumungs-/Evakuierungsübung mit Frist-Ampel.
 - **[[Medizinprodukte]]** — Bestandsverzeichnis + Medizinproduktebuch (MPBetreibV § 13/§ 14) mit STK/MTK-Prüffristen-Ampel, Einweisungen und Vorkommnissen (BfArM).
 - **[[Trinkwasser Legionellen]]** — Legionellen-Untersuchungspflicht für Großanlagen (TrinkwV 2023 § 31): Probenahmestellen, jährliche Frist-Ampel, Maßnahmenwert 100 KbE/100 ml + § 51-Workflow (Maßnahme + Gesundheitsamt-Anzeige).
 - **[[Hygiene MRE]]** — Hygieneplan (Dokument-mit-Freigabe) + MRE-/Infektions-Surveillance je Bewohner mit Meldepflicht-Verfolgung (§ 23 / §§ 6/7 IfSG).
