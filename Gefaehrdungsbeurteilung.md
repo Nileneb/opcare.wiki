@@ -42,3 +42,18 @@ sich ergibt, *welche* Schutzmaßnahmen erforderlich sind. Eigene Domäne `Arbeit
 - `Gefaehrdungsbeurteilung` (Frist-Ampel + SSOT `offeneMassnahmen()`), `Gefaehrdung` (Risiko-Matrix),
   `Schutzmassnahme` (TOP-Typ, umgesetzt/wirksam-geprüft).
 - Services: `GbuFortschreiben` (Max-Semantik), `GbuMonitor` (tenant-scoped Übersicht).
+
+## Belastungs-Live-Index (§ 5 Abs. 3 Nr. 6 ArbSchG, live)
+
+Macht den Faktor **psychische Belastung datengetrieben**: ein `BelastungsAnalyzer` berechnet **je Wohnbereich**
+einen Index aus Pflegelast (`RiskItem`) + mandantenweiter Personaldeckung (§ 113c) + Spitzenzeit + Ergonomie →
+Belastungsstufe `gering/erhöht/hoch/kritisch`.
+
+- **Bewusst schicht-/bereichsbezogen, KEIN Personen-Scoring** — keine § 87-BetrVG-Leistungskontrolle. Personen
+  erscheinen nur als „Besetzung der betroffenen Schicht".
+- **Belastungs-Panel im Dienstplan** (Ampel je Wohnbereich, eine Quelle für Anzeige + Aktion).
+- Überschreitung → **„Leitung melden"** (`Belastungsmeldung` + Benachrichtigung, Dedupe je Station) und
+  **„Entlasten"** legt an der psychische-Belastung-Gefährdung der GBU eine `Schutzmassnahme` an (Signal →
+  dokumentierte Maßnahme).
+- **Offene Belastungsmeldungen + Quittieren** auf diesem GBU-Screen (Sektion oben).
+- Mode C (individuelle Auto-Meldung je MA) bewusst NICHT gebaut — § 87 BetrVG/DSFA-pflichtig.
