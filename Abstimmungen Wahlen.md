@@ -18,7 +18,15 @@ Drei bewusst entkoppelte Modelle:
 Zeitstempel, keine Sequenz, Nachbar-Tabelle timestamp-frei). DSGVO ErwG 26: echte Anonymisierung.
 
 > **Ehrlich:** vollständige Unverkettbarkeit auch gegen Root-Admins erst mit dem Krypto-Härtungspfad
-> (`GeheimKrypto`, blind-signierter Token — vorgemerkt). Beleg-Token bewusst nicht vote-beweisend.
+> (`GeheimKrypto`, blind-signierter Token). Beleg-Token bewusst nicht vote-beweisend.
+
+### `GeheimKrypto` — gebaut & stillgelegt (echter Schalter)
+
+Der krypto-unverkettbare Modus ist kein loses Versprechen mehr, sondern ein **registrierter Inbetriebnahme-Schalter**
+`voting.krypto_unverkettbarkeit_aktiv` (Default aus): Enum-Case `Stimmodus::GeheimKrypto`, Service-Sperre an der
+Quelle (Anlegen **und** Stimmabgabe lehnen ab) und UI-Ausblendung greifen bereits. **Stillgelegt, weil die
+Krypto-Primitive (blind-signierter Token) selbst noch nicht implementiert ist** — bis dahin lehnt der Code den Modus
+ab, statt eine Root-Unverkettbarkeit vorzutäuschen. Aktivieren = Token-Fluss bauen, dann Schalter umlegen.
 
 ## Rechtsrahmen
 
@@ -29,4 +37,5 @@ Zeitstempel, keine Sequenz, Nachbar-Tabelle timestamp-frei). DSGVO ErwG 26: echt
 
 ## Offen
 
-Bewohner-Kiosk-Stimmabgabe (Residents ohne Login → Folge-Inkrement); Krypto-Härtungspfad für Server-Unverkettbarkeit.
+Bewohner-Kiosk-Stimmabgabe (Residents ohne Login → Folge-Inkrement); Implementierung der Krypto-Primitive für den
+bereits als Schalter gebauten `GeheimKrypto`-Modus (siehe oben).
