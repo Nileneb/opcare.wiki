@@ -57,3 +57,14 @@ Belastungsstufe `gering/erhöht/hoch/kritisch`.
   dokumentierte Maßnahme).
 - **Offene Belastungsmeldungen + Quittieren** auf diesem GBU-Screen (Sektion oben).
 - Mode C (individuelle Auto-Meldung je MA) bewusst NICHT gebaut — § 87 BetrVG/DSFA-pflichtig.
+
+### Lage-Farbverlauf + Beschluss-Freischaltung (Mode B/C)
+
+- **Anzeige** der Belastung als weicher **0-10-Lage-Farbverlauf** (10=grün=gut, rein farblich, keine Zahl) statt
+  starrer Stufen — Meldepflicht bleibt intern am Score.
+- **Individuelle freiwillige Selbst-Ampel** (0-10-Slider, Energiebarometer-Muster, **kein fremder Einblick**) +
+  **selbst-initiierte Überlastungs-Meldung** an die Leitung — beide erst nach einem **Mitarbeitenden-Beschluss**
+  (§ 87 BetrVG, Voting-Modul) freigeschaltet. Verwaltung auf der Arbeitsrecht-Seite, offene Selbstmeldungen +
+  Quittieren auf diesem GBU-Screen.
+
+![Selbst-Belastungsampel](energiebarometer-belastung.png)
