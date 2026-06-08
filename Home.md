@@ -95,13 +95,18 @@ Nach Themen aufgeklappt:
 
 ## Aktueller Stand (Track A — Daten-Konformität)
 
-Das FHIR-R4-Pflegeüberleitungs-Dokument (Document-Bundle) umfasst **13 Composition-Sektionen**:
-Diagnosen · Allergien · Medikation · Pflegeplan · Vitalwerte · Funktionsbeurteilungen (Barthel) ·
-Atmung · Bewusstsein/Orientierung · Kontinenz · Ernährung · Medizinprodukte · Angehörige · Verlauf.
+Das FHIR-R4-Pflegeüberleitungs-Dokument (Document-Bundle) umfasst **29 Composition-Sektionen** — neben
+Diagnosen · Allergien · Medikation · Pflegeplan · Vitalwerte · Funktionsbeurteilungen (Barthel) auch
+Atmung/Atemwegszugang/-unterstützung · Bewusstsein/Orientierung · Kontinenz + Harn-/Stuhlableitung (mit
+Anlagedatum) · Zeitpunkt letzte Miktion/Stuhlgang · räumliche Isolation · Patientenwunsch · auffälliges
+Verhalten · Grad der Behinderung · Krankenhausaufenthalt · Empfehlung an die aufnehmende Einrichtung ·
+Krankenkassenkarte/Zuzahlungsbefreiung · Benachrichtigung An-/Zugehörige · Ernährung · Medizinprodukte ·
+Angehörige · Verlauf.
 
 Validiert im CI mit dem **amtlichen HL7-FHIR-Validator** gegen R4 + `de.basisprofil.r4#1.5.0` +
 `kbv.mio.ueberleitungsbogen#1.0.0`: **0 errors**. Das ÜLB-MIO-Bundle (`KBV_PR_MIO_ULB_Bundle`) ist
 **vollkonform** — `meta.profile` ist durchgängig geclaimt und wird **blockierend** erzwungen (expliziter
-`-profile KBV_PR_MIO_ULB_Bundle`-Check, kein `continue-on-error`). Damit ist die Konformität für die Anträge
-**erreicht**; weitere der 41 ÜLB-Sektionen sind optionale Anreicherung, sobald die jeweiligen Daten erhoben
-werden (siehe Track-A-Seite).
+`-profile KBV_PR_MIO_ULB_Bundle`-Check, kein `continue-on-error`). Das **Vollständigkeits-Programm (Gruppen
+A–D)** ist abgeschlossen: **jeder im stationären Kontext erfassbare ÜLB-Datenpunkt hat einen
+UI-Erfassungspfad**. Genuin offen sind nur Sektionen ohne eigenständigen Erfassungs-Datenpunkt (siehe
+Track-A-Seite).

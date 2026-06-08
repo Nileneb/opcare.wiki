@@ -10,7 +10,7 @@ unkritisch; Pflichten (DSGVO, ggf. Zulassung) treffen erst den späteren *Betrei
 
 | Track | Inhalt | Status | Rechtsgate |
 |---|---|---|---|
-| **A — Daten-Konformität** | FHIR R4, deutsche Basisprofile (`de.basisprofil.r4`), **ePflegebericht-MIO** (mio42/KBV, noch nicht final). *ISiK ist krankenhausspezifisch → für Pflege sekundär.* | **läuft** (FHIR-Export + CI-Validierung steht) | nein |
+| **A — Daten-Konformität** | FHIR R4, deutsche Basisprofile (`de.basisprofil.r4`), **ÜLB-MIO Pflegeüberleitung** (`kbv.mio.ueberleitungsbogen` 1.0.0, veröffentlicht). *ISiK ist krankenhausspezifisch → für Pflege sekundär.* | **erreicht** — Bundle vollkonform (0 errors, blockierendes Gate), Vollständigkeits-Programm A–D abgeschlossen (29 Sektionen) | nein |
 | **B — Security-Hygiene** | Tenant-Isolation, RBAC, Audit-Log, IDOR-Härtung, Dependency-Audit (CVE-Gate ✅), SAST | **viel da**, ausbauen | nein |
 | **C — TI-Anbindung + Zulassung** | Online-Auth (GesundheitsID/TI-IDP), KIM, ePA-Schreibzugriff, eVerordnung, Konnektor-Light, gematik-Zulassung, BSI-TR-Konformität | **aufgeschoben** | **ja** |
 | **D — Domäne/Fachlichkeit** | Pflege-Fachfunktionen nach **Nationalen Expertenstandards** (Dekubitus/Sturz/Schmerz/Ernährung/Kontinenz) | **blockiert** auf Quelle (Expertenstandards nicht frei verfügbar) | nein |
