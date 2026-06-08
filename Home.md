@@ -99,5 +99,9 @@ Das FHIR-R4-Pflegeüberleitungs-Dokument (Document-Bundle) umfasst **13 Composit
 Diagnosen · Allergien · Medikation · Pflegeplan · Vitalwerte · Funktionsbeurteilungen (Barthel) ·
 Atmung · Bewusstsein/Orientierung · Kontinenz · Ernährung · Medizinprodukte · Angehörige · Verlauf.
 
-Validiert im CI mit dem **amtlichen HL7-FHIR-Validator** gegen R4 + `de.basisprofil.r4#1.5.0`: **0 errors**.
-ÜLB-MIO-Vollkonformität (`meta.profile`) wird in Phase 6 schrittweise erreicht (siehe Track-A-Seite).
+Validiert im CI mit dem **amtlichen HL7-FHIR-Validator** gegen R4 + `de.basisprofil.r4#1.5.0` +
+`kbv.mio.ueberleitungsbogen#1.0.0`: **0 errors**. Das ÜLB-MIO-Bundle (`KBV_PR_MIO_ULB_Bundle`) ist
+**vollkonform** — `meta.profile` ist durchgängig geclaimt und wird **blockierend** erzwungen (expliziter
+`-profile KBV_PR_MIO_ULB_Bundle`-Check, kein `continue-on-error`). Damit ist die Konformität für die Anträge
+**erreicht**; weitere der 41 ÜLB-Sektionen sind optionale Anreicherung, sobald die jeweiligen Daten erhoben
+werden (siehe Track-A-Seite).
