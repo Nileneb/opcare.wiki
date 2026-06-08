@@ -26,6 +26,7 @@ Nach Themen aufgeklappt:
 - **[[Spitzenzeiten Spitzendienste]]** — tageszeitliche Bedarfs-Fenster (Mahlzeiten/Grundpflege) mit Soll-Personen, Wochen-Deckungsmatrix + Vorschläge für kurze Spitzendienste.
 - **[[Betreuungsschluessel Schichtregeln]]** — § 113c-Personalbedarf im Dienstplan (Soll-vs-Ist-Ampel) + ergonomische Schichtregeln.
 - **[[Mitarbeiterverwaltung]]** — vollständige Personalakte (Personalfragebogen, verschlüsselt) 1:1 am Benutzer, gekoppelt an Rollen + Dienstplan-Pensum.
+- **[[Gefaehrdungsbeurteilung]]** — Gefährdungsbeurteilung (§ 5/§ 6 ArbSchG): GBU je Arbeitsbereich, 6 Gefährdungsfaktoren (inkl. psychischer Belastung), Risiko-Matrix, TOP-Maßnahmen + Fortschreibungs-Frist-Ampel.
 - **[[Arbeitsschutz Nachweise]]** — Nachweis-mit-Frist (Unterweisung/Vorsorge/Erste Hilfe/Brandschutz/BEM) mit Fälligkeits-Ampel.
 - **[[Fortbildungsplan]]** — Pflicht-Themen-Matrix mit Auffrischungs-Ampel (QPR QB6): macht die Fortbildungspflicht des Trägers je Mitarbeiter:in operativ.
 - **[[Energiebarometer]]** — freiwilliges, anonymes Team-Energiebarometer (§ 26 BDSG/§ 87 BetrVG): nur aktueller Wert, kein Verlauf, k-Anonymität.
