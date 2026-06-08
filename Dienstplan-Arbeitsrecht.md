@@ -18,10 +18,20 @@ arbeitsrechtlichen Befunde; offene Verstöße werden oben als „… offen" gez�
 | § 3 ArbZG | Wöchentliche Höchstarbeitszeit | 48 h (24-Wochen-Schnitt) |
 | § 5 ArbZG | Ununterbrochene Ruhezeit | 11 h (Pflege-Ausnahme 10 h) |
 | §§ 9–11 ArbZG | Sonntagsbeschäftigung | Pflege-Ausnahme + Ersatzruhetag |
-| § 4 ArbZG | Ruhepausen | **„nicht prüfbar"** (Pausen nicht erfasst) |
+| § 4 ArbZG | Ruhepausen | ≥ 30 min ab 6 h, ≥ 45 min ab 9 h — **in der Zeiterfassung geprüft** |
 
-Nachtdienste über Mitternacht werden als zusammenhängendes Intervall behandelt. § 4 (Pausen) wird mangels
-Pausen-Erfassung ehrlich als „nicht prüfbar" geführt statt fälschlich als bestanden.
+Nachtdienste über Mitternacht werden als zusammenhängendes Intervall behandelt.
+
+### § 4 Ruhepausen — auf der Ist-Zeit geprüft
+
+![§ 4-Pausenprüfung in der Zeiterfassung](zeiterfassung.png)
+
+Im geplanten Dienstplan sind keine Pausen hinterlegt; der Plan-Befund verweist deshalb auf die Zeiterfassung statt
+„bestanden" vorzutäuschen. Die **Pause ist aber erfasst** (`Zeitbuchung.pause_minuten`) — daher prüft die
+**Zeiterfassung § 4 ArbZG direkt auf der tatsächlichen Arbeitszeit**: je Buchung wird die nach Brutto-Arbeitszeit
+erforderliche Mindestpause (≥ 30 min ab 6 h, ≥ 45 min ab 9 h) gegen die erfasste Pause geprüft und farblich
+ausgewiesen (`§ 4 ✓` / `§ 4 Pause zu kurz`); zu kurze Pausen werden je Woche aufsummiert. Nachtschichten über
+Mitternacht werden brutto korrekt bemessen.
 
 ## Dokumentierte § 14-Begründungen
 
