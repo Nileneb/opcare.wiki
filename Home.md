@@ -30,6 +30,7 @@ Nach Themen aufgeklappt:
 - **[[Arbeitsschutz Nachweise]]** — Nachweis-mit-Frist (Unterweisung/Vorsorge/Erste Hilfe/Brandschutz/BEM) mit Fälligkeits-Ampel.
 - **[[Fortbildungsplan]]** — Pflicht-Themen-Matrix mit Auffrischungs-Ampel (QPR QB6): macht die Fortbildungspflicht des Trägers je Mitarbeiter:in operativ.
 - **[[Energiebarometer]]** — freiwilliges, anonymes Team-Energiebarometer (§ 26 BDSG/§ 87 BetrVG): nur aktueller Wert, kein Verlauf, k-Anonymität.
+- **[[Interner Chat]]** — Team-Kommunikation statt WhatsApp: 1:1/Gruppen/Stations-Kanäle/Ankündigungen, tenant-isoliert, kein Bewohner-Bezug, Ungelesen-Glocke im Header.
 </details>
 
 <details>
